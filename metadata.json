@@ -1,0 +1,5 @@
+{
+  "name": "UNUGHA Room and Vehicle Lending System",
+  "description": "A web application for managing room and vehicle reservations at Universitas Nahdlatul Ulama Al Ghazali Cilacap. Users can browse available assets, make bookings, and view their reservation status.",
+  "requestFramePermissions": []
+}
